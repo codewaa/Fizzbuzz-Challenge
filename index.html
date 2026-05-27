@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FizzBuzz Challenge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>FizzBuzz Challenge</h1>
+      <p class="subtitle">
+        Enter a number and see what FizzBuzz returns!
+      </p>
+      <div class="rules">
+        <span class="rule fizzbuzz">Both 3 & 5 → "FizzBuzz"</span>
+        <span class="rule fizz">Only 3 → "Fizz"</span>
+        <span class="rule buzz">Only 5 → "Buzz"</span>
+        <span class="rule number">Neither → the number</span>
+      </div>
+    </header>
+
+    <div class="input-row">
+      <input type="number" id="numberInput" value="1" min="1" placeholder="Enter a number">
+      <button id="runBtn">Run FizzBuzz</button>
+      <button id="clearBtn">Clear</button>
+    </div>
+
+    <div id="output"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
